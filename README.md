@@ -28,7 +28,9 @@
   &nbsp;&bull;&nbsp;
   <a href="#technical-specifications"><strong>Specs</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#developer-guide--build-from-source"><strong>Developer Build</strong></a>
+  <a href="#developer-guide--build-from-source"><strong>Build From Source</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#about-the-developer"><strong>About the Dev</strong></a>
 </p>
 
 </div>
@@ -172,7 +174,46 @@ FlowMixer/
 └── .github/workflows/          # Automated Windows x64 MSVC + .NET 9 Release CI
 ```
 
+<img src="assets/studio-wave-divider.svg" alt="" width="100%" />
+
+## About the Developer
+
 <div align="center">
-  <br/>
-  <sub>Released under the <a href="LICENSE">MIT License</a> &bull; Crafted with C++20, Direct3D 11 &amp; .NET 9</sub>
+
+<a href="https://github.com/enzoceon">
+  <img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/terminal.svg" alt="Enzoceon — Vibecoder and Creative Developer" width="92%" />
+</a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/h-connect.svg" alt="Connect with Enzoceon" width="100%" />
+
+<br/>
+
+<a href="mailto:hello@enzoceon.com"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-email.svg" alt="Email" /></a>
+<a href="https://x.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-x.svg" alt="X" /></a>
+<a href="https://youtube.com/@enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-youtube.svg" alt="YouTube" /></a>
+<a href="https://instagram.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-instagram.svg" alt="Instagram" /></a>
+<a href="https://linkedin.com/in/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://discord.gg/s6hGbr4wRC"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-discord.svg" alt="Discord" /></a>
+<a href="https://behance.net/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-behance.svg" alt="Behance" /></a>
+<a href="https://bsky.app/profile/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-bluesky.svg" alt="Bluesky" /></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/h-support.svg" alt="Support Enzoceon" width="100%" />
+
+<br/>
+
+<a href="https://github.com/sponsors/Enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-sponsors.svg" alt="GitHub Sponsors" /></a>
+<a href="https://ko-fi.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-kofi.svg" alt="Ko-fi" /></a>
+<a href="https://patreon.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-patreon.svg" alt="Patreon" /></a>
+<a href="https://paypal.me/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-paypal.svg" alt="PayPal" /></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/footer.svg" alt="See you in the next ship. Made with caffeine, curiosity and questionable prompts." width="100%" />
+
+<br/>
+<sub>Released under the <a href="LICENSE">MIT License</a> &bull; Built by <a href="https://github.com/enzoceon">Enzoceon</a></sub>
 </div>
