@@ -181,14 +181,12 @@ FlowMixer/
 <div align="center">
 
 <a href="https://github.com/enzoceon">
-  <img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/terminal.svg" alt="Enzoceon — Vibecoder and Creative Developer" width="92%" />
+  <img src="assets/dev-terminal.svg" alt="FlowMixer Developer Terminal — Enzoceon" width="94%" />
 </a>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/h-connect.svg" alt="Connect with Enzoceon" width="100%" />
-
-<br/>
+<p><strong>Built &amp; Maintained by <a href="https://github.com/enzoceon">Enzoceon</a></strong> &mdash; Connect or support future updates for FlowMixer:</p>
 
 <a href="mailto:hello@enzoceon.com"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-email.svg" alt="Email" /></a>
 <a href="https://x.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-x.svg" alt="X" /></a>
@@ -201,10 +199,6 @@ FlowMixer/
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/h-support.svg" alt="Support Enzoceon" width="100%" />
-
-<br/>
-
 <a href="https://github.com/sponsors/Enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-sponsors.svg" alt="GitHub Sponsors" /></a>
 <a href="https://ko-fi.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-kofi.svg" alt="Ko-fi" /></a>
 <a href="https://patreon.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-patreon.svg" alt="Patreon" /></a>
@@ -212,7 +206,7 @@ FlowMixer/
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/footer.svg" alt="See you in the next ship. Made with caffeine, curiosity and questionable prompts." width="100%" />
+<img src="assets/flowmixer-footer.svg" alt="FlowMixer by Enzoceon" width="100%" />
 
 <br/>
 <sub>Released under the <a href="LICENSE">MIT License</a> &bull; Built by <a href="https://github.com/enzoceon">Enzoceon</a></sub>

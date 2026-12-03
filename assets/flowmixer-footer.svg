@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210" role="img" aria-label="FlowMixer by Enzoceon Footer">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070912"/>
+      <stop offset="1" stop-color="#140e32"/>
+    </linearGradient>
+    <linearGradient id="fw1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00f5d4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#00f5d4" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="ftg" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="850" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#7df4ff"/>
+      <stop offset="0.7" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="fcp"><rect width="1100" height="210" rx="20"/></clipPath>
+    <style>
+      .m { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .wv1 { animation: fwv 9s linear infinite; }
+      .wv2 { animation: fwv 14s linear infinite reverse; }
+      @keyframes fwv { from { transform: translateX(0); } to { transform: translateX(-550px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fcp)">
+    <rect width="1100" height="210" fill="url(#fbg)"/>
+    <text class="m" x="550" y="76" font-size="34" font-weight="800" letter-spacing="5" text-anchor="middle" fill="url(#ftg)">FLOWMIXER BY ENZOCEON</text>
+    <text class="m" x="550" y="108" font-size="13" letter-spacing="1.2" text-anchor="middle" fill="#8c96b8">route any app • shape every frequency • record 1440p60 up to 200 Mbps</text>
+    <path class="wv2" d="M0 154 Q137.5 130 275 154 T550 154 T825 154 T1100 154 T1375 154 T1650 154 T1925 154 T2200 154 V210 H0 Z" fill="url(#fw2)"/>
+    <path class="wv1" d="M0 148 Q137.5 114 275 148 T550 148 T825 148 T1100 148 T1375 148 T1650 148 T1925 148 T2200 148 V210 H0 Z" fill="url(#fw1)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1098.5" height="208.5" rx="19.5" fill="none" stroke="#00f5d4" stroke-opacity="0.32" stroke-width="1.5"/>
+</svg>
