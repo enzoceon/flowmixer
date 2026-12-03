@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" fill="none" role="img" aria-label="FlowMixer Created by Enzoceon — Node Studio Card">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060811"/>
+      <stop offset="55%" stop-color="#0b1022"/>
+      <stop offset="100%" stop-color="#130b26"/>
+    </linearGradient>
+    <linearGradient id="cWireL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="cWireR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f8e"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="cGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.08"/>
+    </pattern>
+    <style>
+      .cw1 { stroke-dasharray: 8 6; animation: cFlow 1.2s linear infinite; }
+      .cw2 { stroke-dasharray: 8 6; animation: cFlow 1.5s linear infinite; }
+      @keyframes cFlow { to { stroke-dashoffset: -28; } }
+    </style>
+  </defs>
+
+  <rect width="1100" height="220" rx="18" fill="url(#cBg)"/>
+  <rect width="1100" height="220" rx="18" fill="url(#cGrid)"/>
+  <rect x="1" y="1" width="1098" height="218" rx="17" stroke="url(#cWireL)" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Left FlowMixer Creator Node Card -->
+  <g transform="translate(34, 28)">
+    <rect width="380" height="164" rx="14" fill="#0d1326" stroke="#00f5d4" stroke-opacity="0.5" stroke-width="1.3"/>
+    <!-- Animated 5-Bar FlowMixer Mark -->
+    <rect x="20" y="20" width="44" height="44" rx="11" fill="#161d36" stroke="#00f5d4" stroke-opacity="0.45"/>
+    <rect x="28" y="36" width="3.8" height="14" rx="1.9" fill="#00f5d4">
+      <animate attributeName="height" values="10;20;12;10" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="37;32;36;37" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="34" y="30" width="3.8" height="24" rx="1.9" fill="#38bdf8">
+      <animate attributeName="height" values="22;12;26;22" dur="0.95s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="31;36;29;31" dur="0.95s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="40" y="27" width="3.8" height="30" rx="1.9" fill="#8b5cf6">
+      <animate attributeName="height" values="28;16;30;28" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="28;34;27;28" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="46" y="33" width="3.8" height="18" rx="1.9" fill="#c084fc">
+      <animate attributeName="height" values="16;24;14;16" dur="1.05s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="34;30;35;34" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="52" y="36" width="3.8" height="14" rx="1.9" fill="#f43f8e">
+      <animate attributeName="height" values="12;22;10;12" dur="1.15s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="36;31;37;36" dur="1.15s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="76" y="38" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="800">Enzoceon</text>
+    <text x="76" y="56" fill="#00f5d4" font-family="Consolas, monospace" font-size="10.5" font-weight="700">CREATOR • FLOWMIXER NODE STUDIO</text>
+
+    <!-- Live Pill -->
+    <rect x="278" y="22" width="84" height="22" rx="11" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5"/>
+    <circle cx="291" cy="33" r="3.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="300" y="36.5" fill="#6ee7b7" font-family="Consolas, monospace" font-size="9.5" font-weight="700">v1.0.0</text>
+
+    <!-- Mini Node Description & Meters -->
+    <text x="20" y="88" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Audio routing, tone shaping &amp; crisp GPU capture</text>
+    <text x="20" y="106" fill="#8c96b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">built from scratch for Windows creators &amp; streamers.</text>
+
+    <rect x="20" y="124" width="340" height="22" rx="6" fill="#070a14" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="30" y="138.5" fill="#a5f3fc" font-family="Consolas, monospace" font-size="10" font-weight="700">REPO: github.com/enzoceon/flowmixer</text>
+
+    <!-- Output Port Dot -->
+    <circle cx="380" cy="82" r="6" fill="#00f5d4" stroke="#070910" stroke-width="2.5"/>
+  </g>
+
+  <!-- Animated Patchbay Bezier Wires -->
+  <path d="M 414 110 C 466 110, 466 72, 520 72" stroke="url(#cWireL)" stroke-width="2.6" class="cw1"/>
+  <path d="M 414 110 C 466 110, 466 148, 520 148" stroke="url(#cWireR)" stroke-width="2.6" class="cw2"/>
+
+  <!-- Right Spec & Telemetry Output Node -->
+  <g transform="translate(520, 28)">
+    <rect width="546" height="164" rx="14" fill="#0d1326" stroke="#8b5cf6" stroke-opacity="0.52" stroke-width="1.3"/>
+    <circle cx="0" cy="44" r="5.5" fill="#00f5d4" stroke="#070910" stroke-width="2"/>
+    <circle cx="0" cy="120" r="5.5" fill="#f43f8e" stroke="#070910" stroke-width="2"/>
+
+    <text x="22" y="34" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="800">Built natively for speed, clarity &amp; zero clutter</text>
+    <text x="22" y="53" fill="#8c96b8" font-family="Consolas, monospace" font-size="10.5">NO WEB BLOAT • NATIVE C++20 AUDIO/VIDEO CORE • CUSTOM STUDIO GLASS UI</text>
+
+    <!-- 3 Telemetry Readout Tiles -->
+    <g transform="translate(22, 70)">
+      <rect width="160" height="72" rx="10" fill="#070a14" stroke="#00f5d4" stroke-opacity="0.32"/>
+      <text x="14" y="24" fill="#00f5d4" font-family="Consolas, monospace" font-size="10.5" font-weight="700">AUDIO ENGINE</text>
+      <text x="14" y="44" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="800">48 kHz WASAPI</text>
+      <text x="14" y="60" fill="#7d88aa" font-family="Consolas, monospace" font-size="9.5">8-Slot Lock-Free Matrix</text>
+    </g>
+    <g transform="translate(193, 70)">
+      <rect width="160" height="72" rx="10" fill="#070a14" stroke="#f43f8e" stroke-opacity="0.35"/>
+      <text x="14" y="24" fill="#f472b6" font-family="Consolas, monospace" font-size="10.5" font-weight="700">GPU CAPTURE</text>
+      <text x="14" y="44" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="800">1440p60 200M</text>
+      <text x="14" y="60" fill="#7d88aa" font-family="Consolas, monospace" font-size="9.5">Catmull-Rom + BT.709</text>
+    </g>
+    <g transform="translate(364, 70)">
+      <rect width="160" height="72" rx="10" fill="#070a14" stroke="#8b5cf6" stroke-opacity="0.38"/>
+      <text x="14" y="24" fill="#c4b5fd" font-family="Consolas, monospace" font-size="10.5" font-weight="700">DESKTOP SHELL</text>
+      <text x="14" y="44" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="800">.NET 9 + WebView2</text>
+      <text x="14" y="60" fill="#7d88aa" font-family="Consolas, monospace" font-size="9.5">Custom Glass Controls</text>
+    </g>
+  </g>
+</svg>

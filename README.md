@@ -181,33 +181,21 @@ FlowMixer/
 <div align="center">
 
 <a href="https://github.com/enzoceon">
-  <img src="assets/dev-terminal.svg" alt="FlowMixer Developer Terminal — Enzoceon" width="94%" />
+  <img src="assets/creator-studio-card.svg" alt="FlowMixer Built by Enzoceon" width="100%" />
 </a>
 
 <br/><br/>
 
-<p><strong>Built &amp; Maintained by <a href="https://github.com/enzoceon">Enzoceon</a></strong> &mdash; Connect or support future updates for FlowMixer:</p>
+<p>
+  <a href="https://github.com/enzoceon"><img src="https://img.shields.io/badge/GitHub-Enzoceon-070910?style=for-the-badge&logo=github&logoColor=00F5D4" alt="GitHub" /></a>
+  <a href="https://discord.gg/s6hGbr4wRC"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://youtube.com/@enzoceon"><img src="https://img.shields.io/badge/YouTube-%40enzoceon-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://x.com/enzoceon"><img src="https://img.shields.io/badge/X-%40enzoceon-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://github.com/sponsors/Enzoceon"><img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+  <a href="https://ko-fi.com/enzoceon"><img src="https://img.shields.io/badge/Support-Ko--fi-F16061?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
+  <a href="mailto:hello@enzoceon.com"><img src="https://img.shields.io/badge/Email-hello%40enzoceon.com-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<a href="mailto:hello@enzoceon.com"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-email.svg" alt="Email" /></a>
-<a href="https://x.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-x.svg" alt="X" /></a>
-<a href="https://youtube.com/@enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-youtube.svg" alt="YouTube" /></a>
-<a href="https://instagram.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-instagram.svg" alt="Instagram" /></a>
-<a href="https://linkedin.com/in/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://discord.gg/s6hGbr4wRC"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-discord.svg" alt="Discord" /></a>
-<a href="https://behance.net/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-behance.svg" alt="Behance" /></a>
-<a href="https://bsky.app/profile/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-bluesky.svg" alt="Bluesky" /></a>
-
-<br/><br/>
-
-<a href="https://github.com/sponsors/Enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-sponsors.svg" alt="GitHub Sponsors" /></a>
-<a href="https://ko-fi.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-kofi.svg" alt="Ko-fi" /></a>
-<a href="https://patreon.com/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-patreon.svg" alt="Patreon" /></a>
-<a href="https://paypal.me/enzoceon"><img src="https://raw.githubusercontent.com/enzoceon/enzoceon/main/assets/btn-paypal.svg" alt="PayPal" /></a>
-
-<br/><br/>
-
-<img src="assets/flowmixer-footer.svg" alt="FlowMixer by Enzoceon" width="100%" />
-
-<br/>
-<sub>Released under the <a href="LICENSE">MIT License</a> &bull; Built by <a href="https://github.com/enzoceon">Enzoceon</a></sub>
+<img src="assets/studio-wave-divider.svg" alt="" width="100%" />
+<sub>Released under the <a href="LICENSE">MIT License</a> &bull; FlowMixer by <a href="https://github.com/enzoceon">Enzoceon</a></sub>
 </div>
