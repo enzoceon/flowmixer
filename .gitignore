@@ -1,0 +1,22 @@
+# Build & publish outputs
+app/bin/
+app/obj/
+dist/
+out/
+publish/
+
+# C++ intermediates & scratch probes
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.user
+*.suo
+.vs/
+mf_probe*
+test_engine*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
