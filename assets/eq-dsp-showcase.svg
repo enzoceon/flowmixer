@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="1100" height="250" fill="none">
+  <defs>
+    <linearGradient id="eqBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a15"/>
+      <stop offset="100%" stop-color="#0e142a"/>
+    </linearGradient>
+    <linearGradient id="eqCurveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="38%" stop-color="#f59e0b"/>
+      <stop offset="72%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#f43f8e"/>
+    </linearGradient>
+    <linearGradient id="eqAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="lGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="rGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f8e"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="250" rx="16" fill="url(#eqBg)" stroke="#00f5d4" stroke-opacity="0.28" stroke-width="1.2"/>
+
+  <!-- Left Card: Live Animated Tone EQ Curve & 8-Control Badges -->
+  <g transform="translate(22, 18)">
+    <rect width="560" height="214" rx="13" fill="#090d1b" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="18" y="26" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="800">8-Control Tone &amp; Spatial Equalizer</text>
+    <rect x="466" y="11" width="76" height="21" rx="7" fill="#00f5d4" fill-opacity="0.14" stroke="#00f5d4" stroke-opacity="0.45"/>
+    <text x="504" y="25" text-anchor="middle" fill="#00f5d4" font-family="Consolas, monospace" font-size="10" font-weight="700">EQ LIVE</text>
+
+    <!-- EQ Grid & Animated Curve -->
+    <g transform="translate(18, 42)">
+      <rect width="524" height="106" rx="10" fill="#05070e" stroke="#ffffff" stroke-opacity="0.08"/>
+      <line x1="0" y1="53" x2="524" y2="53" stroke="#ffffff" stroke-opacity="0.1"/>
+      <line x1="131" y1="0" x2="131" y2="106" stroke="#ffffff" stroke-opacity="0.05"/>
+      <line x1="262" y1="0" x2="262" y2="106" stroke="#ffffff" stroke-opacity="0.05"/>
+      <line x1="393" y1="0" x2="393" y2="106" stroke="#ffffff" stroke-opacity="0.05"/>
+
+      <path fill="url(#eqAreaGrad)">
+        <animate attributeName="d" dur="4.2s" repeatCount="indefinite"
+          values="
+            M 0 68 C 70 28, 140 28, 210 56 C 280 82, 340 34, 410 38 C 460 40, 495 26, 524 22 L 524 106 L 0 106 Z;
+            M 0 54 C 70 36, 140 62, 210 38 C 280 18, 340 48, 410 26 C 460 18, 495 42, 524 38 L 524 106 L 0 106 Z;
+            M 0 68 C 70 28, 140 28, 210 56 C 280 82, 340 34, 410 38 C 460 40, 495 26, 524 22 L 524 106 L 0 106 Z" />
+      </path>
+      <path stroke="url(#eqCurveGrad)" stroke-width="3" fill="none">
+        <animate attributeName="d" dur="4.2s" repeatCount="indefinite"
+          values="
+            M 0 68 C 70 28, 140 28, 210 56 C 280 82, 340 34, 410 38 C 460 40, 495 26, 524 22;
+            M 0 54 C 70 36, 140 62, 210 38 C 280 18, 340 48, 410 26 C 460 18, 495 42, 524 38;
+            M 0 68 C 70 28, 140 28, 210 56 C 280 82, 340 34, 410 38 C 460 40, 495 26, 524 22" />
+      </path>
+    </g>
+
+    <!-- 8 Compact Parameter Badges -->
+    <g transform="translate(18, 160)" font-family="Consolas, monospace" font-size="9.5" font-weight="700">
+      <rect x="0"   y="0" width="124" height="20" rx="6" fill="#121a30" stroke="#00f5d4" stroke-opacity="0.35"/>
+      <text x="62"  y="13.5" text-anchor="middle" fill="#a5f3fc">BASS ±12 dB</text>
+      <rect x="133" y="0" width="124" height="20" rx="6" fill="#121a30" stroke="#f59e0b" stroke-opacity="0.35"/>
+      <text x="195" y="13.5" text-anchor="middle" fill="#fde68a">MID-RANGE 850Hz</text>
+      <rect x="266" y="0" width="124" height="20" rx="6" fill="#121a30" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="328" y="13.5" text-anchor="middle" fill="#bae6fd">CLARITY 3.2kHz</text>
+      <rect x="399" y="0" width="125" height="20" rx="6" fill="#121a30" stroke="#f43f8e" stroke-opacity="0.35"/>
+      <text x="461" y="13.5" text-anchor="middle" fill="#fbcfe8">TREBLE AIR 8kHz</text>
+
+      <rect x="0"   y="25" width="124" height="20" rx="6" fill="#121a30" stroke="#10b981" stroke-opacity="0.35"/>
+      <text x="62"  y="38.5" text-anchor="middle" fill="#6ee7b7">LOUDNESS AGC</text>
+      <rect x="133" y="25" width="124" height="20" rx="6" fill="#121a30" stroke="#8b5cf6" stroke-opacity="0.35"/>
+      <text x="195" y="38.5" text-anchor="middle" fill="#ddd6fe">ROOM AMBIENCE</text>
+      <rect x="266" y="25" width="124" height="20" rx="6" fill="#121a30" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="328" y="38.5" text-anchor="middle" fill="#bae6fd">3D SURROUND</text>
+      <rect x="399" y="25" width="125" height="20" rx="6" fill="#121a30" stroke="#fb7185" stroke-opacity="0.45"/>
+      <text x="461" y="38.5" text-anchor="middle" fill="#fecdd3">OVERDRIVE +14dB</text>
+    </g>
+  </g>
+
+  <!-- Right Card: Hardware L/R Balance + Mic Voice DSP -->
+  <g transform="translate(600, 18)">
+    <rect width="478" height="214" rx="13" fill="#090d1b" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="18" y="26" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="800">Hardware L/R Monitor &amp; Voice DSP</text>
+    <rect x="392" y="11" width="68" height="21" rx="7" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-opacity="0.48"/>
+    <text x="426" y="25" text-anchor="middle" fill="#fde68a" font-family="Consolas, monospace" font-size="10" font-weight="700">HEAR ON</text>
+
+    <!-- L & R Live Hardware Oscilloscope Tracks -->
+    <g transform="translate(18, 44)">
+      <rect width="442" height="44" rx="9" fill="#05070e" stroke="#00f5d4" stroke-opacity="0.28"/>
+      <text x="12" y="17" fill="#00f5d4" font-family="Consolas, monospace" font-size="10" font-weight="700">LEFT CHANNEL (L) • SESSION + ENDPOINT</text>
+      <rect x="12" y="25" width="418" height="9" rx="4.5" fill="#12182b"/>
+      <rect x="12" y="25" height="9" rx="4.5" fill="url(#lGrad)">
+        <animate attributeName="width" values="180;390;240;350;180" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g transform="translate(18, 96)">
+      <rect width="442" height="44" rx="9" fill="#05070e" stroke="#f43f8e" stroke-opacity="0.28"/>
+      <text x="12" y="17" fill="#f43f8e" font-family="Consolas, monospace" font-size="10" font-weight="700">RIGHT CHANNEL (R) • TEST L / TEST R PING</text>
+      <rect x="12" y="25" width="418" height="9" rx="4.5" fill="#12182b"/>
+      <rect x="12" y="25" height="9" rx="4.5" fill="url(#rGrad)">
+        <animate attributeName="width" values="330;190;400;260;330" dur="1.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Mic Voice DSP Strip -->
+    <g transform="translate(18, 152)">
+      <rect width="442" height="48" rx="9" fill="#10172d" stroke="#f59e0b" stroke-opacity="0.32"/>
+      <text x="12" y="19" fill="#fde68a" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">Dedicated Mic Chain: HPF → EQ → 3-Band Noise Control</text>
+      <text x="12" y="36" fill="#8c96b8" font-family="Consolas, monospace" font-size="9.5">Gate • Dynamic De-Esser • Tube Warmth • Optical Comp • Auto-Ducking</text>
+    </g>
+  </g>
+</svg>

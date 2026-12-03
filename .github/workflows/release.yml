@@ -31,17 +31,14 @@ jobs:
         with:
           dotnet-version: '9.0.x'
 
-      - name: Publish Portable & Lightweight Builds
+      - name: Publish Portable Windows Release Package
         shell: pwsh
         run: |
-          $tag = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { 'dev' }
+          $tag = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { 'v1.0.0' }
           New-Item -ItemType Directory -Force -Path release_out | Out-Null
 
           dotnet publish app/FlowMixer.csproj -c Release -r win-x64 --self-contained true -o publish_portable
           Compress-Archive -Path publish_portable/* -DestinationPath "release_out/FlowMixer-$tag-win-x64-Portable.zip" -CompressionLevel Optimal
-
-          dotnet publish app/FlowMixer.csproj -c Release -r win-x64 --self-contained false -o publish_light
-          Compress-Archive -Path publish_light/* -DestinationPath "release_out/FlowMixer-$tag-win-x64-Lightweight.zip" -CompressionLevel Optimal
 
           Get-FileHash release_out/*.zip -Algorithm SHA256 | ForEach-Object {
             "$($_.Hash.ToLowerInvariant())  $(Split-Path $_.Path -Leaf)"
@@ -52,6 +49,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            release_out/*.zip
+            release_out/FlowMixer-*-win-x64-Portable.zip
             release_out/SHA256SUMS.txt
-          generate_release_notes: true
+          generate_release_notes: false

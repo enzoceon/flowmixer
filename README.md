@@ -1,133 +1,178 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" alt="FlowMixer Animated Banner" width="100%" />
+<img src="assets/hero-banner.svg" alt="FlowMixer Node Studio Animated Hero" width="100%" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=760&height=34&lines=Node+Audio+Playground+%E2%80%A2+Per-App+WASAPI+Loopback;Voice+DSP+Studio+%E2%80%A2+3-Band+Adaptive+Noise+Suppression;Zero-Copy+60FPS+DXGI+Capture+%E2%80%A2+Up+to+1440p60+%40+200+Mbps;Real+Hardware+L%2FR+Balance+%2B+Live+Hear+Headphone+Sidetone)](https://github.com/enzoceon/flowmixer)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=850&color=00F5D4&center=true&vCenter=true&width=820&height=34&lines=Visual+Node+Audio+Router+%E2%80%A2+Per-App+WASAPI+Process+Loopback;8-Control+Sound+%26+Spatial+EQ+%E2%80%A2+Real+Hardware+%2B+Listener+L%2FR+Balance;Studio+Voice+DSP+%E2%80%A2+3-Band+Noise+Control+%2B+Live+Hear+Headphone+Sidetone;DXGI+GPU+Capture+%E2%80%A2+Catmull-Rom+1440p60+up+to+200+Mbps+BT.709+MP4)](https://github.com/enzoceon/flowmixer)
 
 <p>
   <a href="https://github.com/enzoceon/flowmixer/releases/latest">
-    <img src="https://img.shields.io/github/v/release/enzoceon/flowmixer?style=for-the-badge&label=DOWNLOAD%20RELEASE&color=00F5D4&logo=windows&logoColor=070910" alt="Download Latest Release" />
+    <img src="https://img.shields.io/github/v/release/enzoceon/flowmixer?style=for-the-badge&label=DOWNLOAD%20PORTABLE&color=00F5D4&logo=windows&logoColor=070910" alt="Download Latest Release" />
   </a>
-  <img src="https://img.shields.io/badge/.NET-9.0%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
   <img src="https://img.shields.io/badge/Engine-C%2B%2B20%20WASAPI%20%2B%20D3D11-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Video-H.264%20L5.2%20%E2%80%A2%20200%20Mbps-F43F8E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Video-1440p60%20%E2%80%A2%20200%20Mbps-F43F8E?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Audio-48%20kHz%2024--bit%20WAV-8B5CF6?style=for-the-badge" />
   <img src="https://img.shields.io/github/license/enzoceon/flowmixer?style=for-the-badge&color=38BDF8" />
 </p>
 
 <p>
-  <a href="https://github.com/enzoceon/flowmixer/releases/latest"><strong>&#x2B07; Download Portable Windows x64 (.zip)</strong></a>
+  <a href="https://github.com/enzoceon/flowmixer/releases/latest"><strong>&#x2B07; Download FlowMixer Portable (.zip)</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#build-from-source"><strong>Build From Source</strong></a>
+  <a href="#quick-install"><strong>Quick Install</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="#architecture--live-signal-flow"><strong>Signal Architecture</strong></a>
+  <a href="#architecture--signal-flow"><strong>Signal Flow</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#studio-workspaces"><strong>Studio Workspaces</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#technical-specifications"><strong>Specs</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#developer-guide--build-from-source"><strong>Developer Build</strong></a>
 </p>
 
 </div>
 
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
-## Quick Install (Portable Windows x64)
+## Why FlowMixer?
 
-1. Download **`FlowMixer-v1.0.0-win-x64-Portable.zip`** from the **[Latest Releases](https://github.com/enzoceon/flowmixer/releases/latest)** page *(no separate .NET install required)*.
-2. Extract anywhere and launch **`FlowMixer.exe`**.
-3. *(Optional)* Click **Install Virtual Mic** in the top bar once to install the bundled VB-Audio Virtual Cable for isolated Discord / voice-call routing.
+Most Windows audio routers either force clunky multi-window virtual cables with zero voice processing, or leave Discord listeners hearing distorted echoes while your screen recorder spits out washed-out blurry video.
+
+**FlowMixer** unifies everything inside one responsive, dark-glass desktop studio powered by a custom **48 kHz C++20 WASAPI + Direct3D 11 native engine**:
+
+- **Route any app independently** — send Spotify, browser tabs, or game audio cleanly to your **Virtual Mic**, **Speakers**, or **Recorder** while isolating voice apps like Discord (`Excl. Discord`).
+- **Shape every frequency in real time** — dial in deep sub-bass, mid-range warmth, vocal presence, 3D surround, overdrive loudness, and real **hardware + listener Left/Center/Right channel balance**.
+- **Hear yourself with studio clarity** — process your microphone through a full broadcast DSP rack and toggle instant **`Hear`** headphone monitoring straight from the titlebar.
+- **Record crisp `1440p60` MP4s up to `200 Mbps`** — DXGI GPU capture with **16-tap Catmull-Rom bicubic scaling**, Full-Range `0–255` BT.709 color, and lossless `24-bit WAV` playback built right into the same deck.
 
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
-## Architecture & Live Signal Flow
+## Quick Install
+
+1. Download **`FlowMixer-v1.0.0-win-x64-Portable.zip`** from **[Releases](https://github.com/enzoceon/flowmixer/releases/latest)**.
+2. Extract the archive anywhere and launch **`FlowMixer.exe`** *(everything required is bundled — no external .NET setup needed)*.
+3. *(Optional for Discord / calls)* Click **Install Virtual Mic** in the top bar once to set up the bundled VB-Audio Virtual Cable device, then set **CABLE Output (VB-Audio Virtual Cable)** as your input device inside Discord, OBS, or Zoom.
+
+<img src="assets/studio-wave-divider.svg" alt="" width="100%" />
+
+## Architecture & Signal Flow
 
 <div align="center">
-  <img src="assets/signal-pipeline.svg" alt="FlowMixer Audio and Video Signal Pipeline" width="100%" />
+  <img src="assets/signal-pipeline.svg" alt="FlowMixer Live Audio and Video Signal Architecture" width="100%" />
 </div>
 
-FlowMixer pairs a custom-engineered **C++20 native audio/video engine** (`FlowMixerEngine.dll`) with a **WPF + Edge WebView2 hardware-accelerated studio interface** (`FlowMixer.exe`) built to route desktop applications cleanly into Discord, calls, speakers, and ultra-high-bitrate local recordings — with zero bloat.
+Every audio frame flows through a lock-free `48 kHz` stereo mixing matrix (`FlowMixerEngine.dll`) with zero sample-rate drift, while DXGI Desktop Duplication captures monitor/window surfaces directly on GPU for both `640×360` live UI preview and `H.264 High L5.2` encoding.
 
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
-## Core Studio Workspaces
+## Studio Workspaces
+
+### 1. Playground — Visual Node Patchbay
+- **Per-Application Process Loopback**: Capture individual running processes (`chrome.exe`, games, media players) or system-wide desktop audio excluding Discord (`All Desktop (Excl. Discord)`).
+- **Drag-and-Wire Routing**: Drag glowing port dots between Source nodes and **Virtual Mic**, **Speakers**, or **Recording** nodes with live animated Bezier wires and per-node 22-bar real-time meters.
+- **Instant Titlebar Controls**: One-click **Audio (`Live / Muted`)**, **Hear (`Hear / Muted`)**, **Mic (`Live / Muted`)**, **Always-on-Top Pin**, and **Minimize to System Tray**.
+
+---
+
+### 2. Sound & EQ + 3. Mic DSP Studio
+
+<div align="center">
+  <img src="assets/eq-dsp-showcase.svg" alt="FlowMixer 8-Control EQ, Hardware L/R Monitor and Voice DSP" width="100%" />
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>1. Playground — Visual Node Patchbay</h3>
+      <h4>Sound &amp; Spatial Equalizer</h4>
       <ul>
-        <li><strong>Per-App WASAPI Process Loopback</strong>: Isolate or exclude Discord, browsers, games, or full desktop audio independently.</li>
-        <li><strong>Interactive Drag &amp; Wire Matrix</strong>: Connect any Source node to <strong>Virtual Mic</strong>, <strong>Speakers</strong>, or <strong>Recorder</strong> with live animated Bezier signal wires.</li>
-        <li><strong>Built-In VB-Cable Installer</strong>: One-click virtual audio device setup bundled under <code>drivers/vbcable/</code>.</li>
+        <li><strong>8 Live DSP Shaping Controls</strong>: Bass, Mid-Range, Clarity, Treble, Loudness AGC, Room Ambience, 3D Surround, and Overdrive.</li>
+        <li><strong>Real-Time Biquad Curve &amp; 32-Band FFT</strong>: Instant visual frequency response graph + animated per-band micro waveforms.</li>
+        <li><strong>True Hardware + Listener L/C/R Balance</strong>: Simultaneously controls Virtual Mic stereo pan and physical Windows playback endpoints via <code>IAudioEndpointVolume</code> + persistent <code>IChannelAudioVolume</code> session routing, with built-in <strong>Test L</strong> / <strong>Test R</strong> diagnostic tone pings.</li>
+        <li><strong>Anti-Clip Peak Limiter</strong>: Look-ahead gain reduction badge protects both local monitors and voice-chat listeners from clipping.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>2. Sound &amp; EQ — Tone, Stage &amp; L/R Control</h3>
+      <h4>Dedicated Mic Voice Studio</h4>
       <ul>
-        <li><strong>8 Live DSP Shaping Controls</strong>: Bass, Mid-Range, Presence Clarity, Treble, Loudness, Room Ambience, Surround, and Overdrive.</li>
-        <li><strong>Real Hardware + Listener L/R Balance</strong>: Adjust physical playback channel balance via Windows <code>IAudioEndpointVolume</code> + <code>IChannelAudioVolume</code> session persistence alongside Virtual Mic mix pan, plus <strong>Test L / Test R</strong> ping tones.</li>
-        <li><strong>Anti-Clip Limiter &amp; Real-Time 32-Band FFT</strong>: Interactive EQ response curve + live L/R oscilloscope meters.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>3. Mic — Dedicated Voice DSP Chain</h3>
-      <ul>
-        <li><strong>Studio Voice Chain</strong>: DC blocker, Voice HPF (80 / 120 Hz), Warmth, Presence, Clarity, Air, <strong>3-Band Adaptive Noise Suppressor</strong>, Noise Gate, Dynamic De-Esser, Tube Saturation, Optical Compressor, and <strong>Auto-Ducking</strong>.</li>
-        <li><strong>Instant Headphone Sidetone (<code>Hear</code>)</strong>: Top-bar toggle lets you hear your live processed voice immediately in your speakers/headphones.</li>
-        <li><strong>16-Band Mic Spectrum</strong> &amp; RAW/OUT gain-reduction meters (NS, Comp, De-Ess, Duck).</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>4. Recorder — 1440p60 GPU Capture &amp; Deck</h3>
-      <ul>
-        <li><strong>DXGI Desktop Duplication + 16-Tap Catmull-Rom GPU Scaling</strong>: Exact <code>1:1</code> native passthrough or edge-sharp upscaling to <code>1440p QHD</code>.</li>
-        <li><strong>Full-Range BT.709 <code>0–255</code> H.264 L5.2 MP4</strong>: 4-worker persistent NV12 stripe converter + bitrate tiers from <code>8 Mbps</code> all the way to <strong><code>80 / 120 / 160 / 200 Mbps</code></strong> + lossless <code>24-bit 48 kHz WAV</code>.</li>
-        <li><strong>All-in-One Studio Deck</strong>: <code>640x360</code> live preview canvas, live audio oscilloscope, inline seekable waveform player, and captures library.</li>
+        <li><strong>Broadcast Tone Shaping</strong>: DC offset removal, selectable 80/120 Hz Voice High-Pass Filter, Warmth, Presence, Clarity, and Air sheen.</li>
+        <li><strong>3-Band Adaptive Noise Control</strong>: Independent low-hum, mid-room, and high-hiss adaptive floor tracking + smooth threshold Noise Gate with open/closed LED telemetry.</li>
+        <li><strong>Dynamics &amp; Auto-Ducking</strong>: Dynamic 5 kHz De-Esser, analog Tube Saturation, soft-knee Optical Compressor, and automatic background app ducking when speaking.</li>
+        <li><strong>Direct <code>Hear</code> Monitor</strong>: Click <code>Hear</code> in the top bar or Mic tab to audition your exact processed voice live in headphones.</li>
       </ul>
     </td>
   </tr>
 </table>
 
+---
+
+### 4. Studio Capture & 1440p60 Recorder
+
+<div align="center">
+  <img src="assets/recorder-showcase.svg" alt="FlowMixer 1440p60 200 Mbps Studio Recorder" width="100%" />
+</div>
+
+- **Unified Single-Screen Studio**: Capture Display, Application Window, or Lossless Stereo Audio with quick **1440p Studio**, **1080p60**, and **Audio** presets, live FPS/Drop/Bitrate pills, and mixed `System / Mic / Both` audio routing.
+- **GPU Catmull-Rom Sharpening**: Exact `1:1` native pixel passthrough or 16-tap bicubic Catmull-Rom GPU scaling for crisp text and sharp edges when upscaling to `2560×1440 QHD`.
+- **Up to `200 Mbps` Full-Range BT.709 H.264 L5.2**: Select `8M`, `15M`, `25M`, `40M`, `50M`, **`80M`**, **`120M`**, **`160M`**, or **`200M`** video bitrate paired with `192–320 kbps` AAC or `48 kHz / 24-bit WAV` audio.
+- **Built-In Preview & Inline Player**: `640×360` GPU capture monitor, live audio visualizer bars, inline MP4/WAV playback deck with 72-bar seekable waveform, loop, `0.5x–2.0x` playback speed, and capture manager.
+
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
-## Custom UI Polish & Desktop UX
+## Technical Specifications
 
-- **100% Custom Controls**: Zero native browser `<select>` elements or white OS `title=` tooltips — custom animated dropdowns, sliders, switches, pill toggles, and viewport-clamped dark-glass tooltips (`#flowTooltip`).
-- **Frameless Precision Windowing**: Thin `1px` edge, flush perimeter edge/corner resizing, locked `1180x780` minimum size matching launch dimensions, Pin Always-on-Top button, and a minimal 3-item system tray menu (**Open FlowMixer**, **Pause/Resume Engine**, **Quit FlowMixer**).
+| Subsystem | Implementation Details |
+| :--- | :--- |
+| **Audio Matrix Core** | `48 kHz` Stereo Float32 WASAPI Shared/Loopback + Process Loopback (`AUDCLNT_STREAMFLAGS_LOOPBACK` & `ActivateAudioInterfaceAsync`), Hermite resampling |
+| **Hardware Balance** | `IAudioEndpointVolume` channel scalars + `IAudioSessionManager2` / `IChannelAudioVolume` periodic session balance sync |
+| **Voice DSP Chain** | Biquad EQ filters + 3-band adaptive noise suppressor + RMS gate + 5 kHz dynamic de-esser + `tanh` saturation + optical compressor + auto-ducker |
+| **Video Capture & Scale** | Direct3D 11 + DXGI `IDXGIOutputDuplication` (DWM `PrintWindow` & GDI `HALFTONE` fallback) + HLSL 16-tap Catmull-Rom shader |
+| **Video Color & Encoding** | 4-worker persistent thread pool `BGRA -> NV12` Full-Range BT.709 (`0–255`) + Media Foundation H.264 High Profile Level 5.2 (`1–200 Mbps`) + AAC |
+| **Desktop Interface** | .NET 9 WPF frameless host + Edge WebView2 zero-copy shared memory preview + 100% custom glass dropdowns, sliders, switches & tooltips |
 
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
-## Build From Source
+## Developer Guide & Build From Source
+
+> This section is for contributors modifying the C++ engine or WPF/WebView2 UI locally.
 
 ### Prerequisites
-- Windows 10 / 11 (`x64`)
-- Visual Studio 2022 (`vcvars64.bat` C++20 Desktop toolchain + Windows SDK)
-- .NET 9 SDK (`net9.0-windows`)
-- Microsoft Edge WebView2 Runtime
+- **OS**: Windows 10 / 11 (`x64`)
+- **C++ Toolchain**: Visual Studio 2022 (`vcvars64.bat`, C++20 toolchain + Windows SDK)
+- **.NET SDK**: .NET 9 SDK (`net9.0-windows`)
+- **Runtime**: Microsoft Edge WebView2 Runtime
 
-### 1. Build Native C++ Engine
+### 1. Compile the Native C++ Audio & Video Engine
 ```bat
 cd engine
 build_engine.bat
 ```
+Produces `engine\FlowMixerEngine.dll` from `engine\FlowMixerEngine.cpp`.
 
-### 2. Build or Publish WPF Application
+### 2. Publish the Portable Application
 ```powershell
-dotnet publish "app\FlowMixer.csproj" -c Release -r win-x64 --self-contained false -o "dist"
+dotnet publish "app\FlowMixer.csproj" -c Release -r win-x64 --self-contained true -o "dist"
 ```
 
-### Project Layout
+### Repository Structure
 ```text
 FlowMixer/
 ├── engine/
-│   ├── FlowMixerEngine.cpp   # WASAPI matrix, voice DSP, DXGI/D3D11 + Media Foundation MP4/WAV
-│   ├── FlowMixerEngine.h     # Native C ABI exports
-│   └── build_engine.bat      # MSVC C++20 DLL build script
+│   ├── FlowMixerEngine.cpp     # WASAPI matrix mixer, voice DSP, DXGI/D3D11 & MF MP4/WAV encoder
+│   ├── FlowMixerEngine.h       # Native C ABI definitions
+│   └── build_engine.bat        # MSVC x64 C++20 DLL compiler script
 ├── app/
-│   ├── MainWindow.xaml(.cs)  # WPF host, WebView2 shared preview buffer, Win32 resize chrome
-│   ├── TrayMenuWindow.*      # Custom dark-glass system tray popup
-│   ├── NativeEngine.cs       # P/Invoke bridge to FlowMixerEngine.dll
-│   └── Assets/ui/            # HTML/CSS/JS studio interface & custom tooltip/dropdown engine
-├── drivers/vbcable/          # Bundled VB-Audio Virtual Cable installer files
-└── assets/                   # Animated SVG banners & pipeline diagrams
+│   ├── MainWindow.xaml(.cs)    # WPF host, WebView2 shared preview buffer & native resize chrome
+│   ├── TrayMenuWindow.xaml(.cs)# Compact custom system tray menu
+│   ├── NativeEngine.cs         # P/Invoke declarations for FlowMixerEngine.dll
+│   ├── MixerModels.cs          # Patchbay, DSP & recording JSON state models
+│   └── Assets/ui/              # Studio HTML/CSS/JS UI & custom tooltip/dropdown components
+├── drivers/vbcable/            # Bundled VB-Audio Virtual Cable installer files
+├── assets/                     # Animated GitHub SVG banners, diagrams & showcase graphics
+└── .github/workflows/          # Automated Windows x64 MSVC + .NET 9 Release CI
 ```
+
+<div align="center">
+  <br/>
+  <sub>Released under the <a href="LICENSE">MIT License</a> &bull; Crafted with C++20, Direct3D 11 &amp; .NET 9</sub>
+</div>
