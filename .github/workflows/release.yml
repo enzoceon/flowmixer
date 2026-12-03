@@ -1,0 +1,57 @@
+name: Build & Release FlowMixer
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup MSVC x64 Developer Environment
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Build Native C++ Engine (FlowMixerEngine.dll)
+        run: |
+          cd engine
+          cl /nologo /O2 /std:c++20 /EHsc /LD FlowMixerEngine.cpp /Fe:FlowMixerEngine.dll /Fo:FlowMixerEngine.obj ole32.lib mmdevapi.lib avrt.lib propsys.lib psapi.lib mfplat.lib mfreadwrite.lib mfuuid.lib gdi32.lib user32.lib d3d11.lib dxgi.lib d3dcompiler.lib dwmapi.lib
+
+      - name: Setup .NET 9 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+
+      - name: Publish Portable & Lightweight Builds
+        shell: pwsh
+        run: |
+          $tag = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME } else { 'dev' }
+          New-Item -ItemType Directory -Force -Path release_out | Out-Null
+
+          dotnet publish app/FlowMixer.csproj -c Release -r win-x64 --self-contained true -o publish_portable
+          Compress-Archive -Path publish_portable/* -DestinationPath "release_out/FlowMixer-$tag-win-x64-Portable.zip" -CompressionLevel Optimal
+
+          dotnet publish app/FlowMixer.csproj -c Release -r win-x64 --self-contained false -o publish_light
+          Compress-Archive -Path publish_light/* -DestinationPath "release_out/FlowMixer-$tag-win-x64-Lightweight.zip" -CompressionLevel Optimal
+
+          Get-FileHash release_out/*.zip -Algorithm SHA256 | ForEach-Object {
+            "$($_.Hash.ToLowerInvariant())  $(Split-Path $_.Path -Leaf)"
+          } | Set-Content release_out/SHA256SUMS.txt
+
+      - name: Upload Release Assets
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release_out/*.zip
+            release_out/SHA256SUMS.txt
+          generate_release_notes: true

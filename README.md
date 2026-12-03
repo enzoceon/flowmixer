@@ -7,14 +7,33 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&width=760&height=34&lines=Node+Audio+Playground+%E2%80%A2+Per-App+WASAPI+Loopback;Voice+DSP+Studio+%E2%80%A2+3-Band+Adaptive+Noise+Suppression;Zero-Copy+60FPS+DXGI+Capture+%E2%80%A2+Up+to+1440p60+%40+200+Mbps;Real+Hardware+L%2FR+Balance+%2B+Live+Hear+Headphone+Sidetone)](https://github.com/enzoceon/flowmixer)
 
 <p>
+  <a href="https://github.com/enzoceon/flowmixer/releases/latest">
+    <img src="https://img.shields.io/github/v/release/enzoceon/flowmixer?style=for-the-badge&label=DOWNLOAD%20RELEASE&color=00F5D4&logo=windows&logoColor=070910" alt="Download Latest Release" />
+  </a>
   <img src="https://img.shields.io/badge/.NET-9.0%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Engine-C%2B%2B20%20WASAPI%20%2B%20D3D11-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Video-H.264%20L5.2%20%E2%80%A2%20200%20Mbps-F43F8E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Audio-48%20kHz%2024--bit%20WAV-00F5D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UI-WebView2%20Glass%20Studio-38BDF8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Audio-48%20kHz%2024--bit%20WAV-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/github/license/enzoceon/flowmixer?style=for-the-badge&color=38BDF8" />
+</p>
+
+<p>
+  <a href="https://github.com/enzoceon/flowmixer/releases/latest"><strong>&#x2B07; Download Portable Windows x64 (.zip)</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#build-from-source"><strong>Build From Source</strong></a>
+  &nbsp;&bull;&nbsp;
+  <a href="#architecture--live-signal-flow"><strong>Signal Architecture</strong></a>
 </p>
 
 </div>
+
+<img src="assets/studio-wave-divider.svg" alt="" width="100%" />
+
+## Quick Install (Portable Windows x64)
+
+1. Download **`FlowMixer-v1.0.0-win-x64-Portable.zip`** from the **[Latest Releases](https://github.com/enzoceon/flowmixer/releases/latest)** page *(no separate .NET install required)*.
+2. Extract anywhere and launch **`FlowMixer.exe`**.
+3. *(Optional)* Click **Install Virtual Mic** in the top bar once to install the bundled VB-Audio Virtual Cable for isolated Discord / voice-call routing.
 
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
