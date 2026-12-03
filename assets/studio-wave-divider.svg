@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 32" width="1100" height="32" fill="none">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f5d4" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#f43f8e" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f43f8e" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .wave-line { stroke-dasharray: 14 8; animation: slideLine 2.4s linear infinite; }
+      @keyframes slideLine { to { stroke-dashoffset: -44; } }
+    </style>
+  </defs>
+  <line x1="20" y1="16" x2="1080" y2="16" stroke="url(#divGrad)" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path class="wave-line" d="M 40 16 Q 110 4, 180 16 T 320 16 T 460 16 T 600 16 T 740 16 T 880 16 T 1020 16" stroke="url(#divGrad)" stroke-width="2" fill="none"/>
+  <circle cx="550" cy="16" r="4" fill="#00f5d4">
+    <animate attributeName="r" values="3;5.5;3" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
