@@ -478,9 +478,12 @@ g.flowing .wire-glow { stroke-width: 7px; }
   background: var(--bg-inset); border: 1px solid var(--border); border-radius: 11px;
   padding: 9px 11px; display: flex; flex-direction: column; gap: 7px; flex-shrink: 0;
 }
-.mic-quick-row { display: flex; align-items: center; gap: 8px; }
-.compact-seg { gap: 3px; }
-.compact-seg .seg-btn { padding: 2px 7px; font-size: 9.5px; }
+.mic-quick-row { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.mic-quick-row .val-readout { min-width: 38px; text-align: right; }
+.compact-seg { gap: 3px; flex-wrap: nowrap; flex-shrink: 0; }
+.compact-seg .seg-btn {
+  flex: 0 0 auto; padding: 3px 8px; font-family: var(--font-sans); font-size: 10px; font-weight: 700;
+}
 .mic-route-strip { display: flex; align-items: center; gap: 8px; padding-top: 2px; }
 .mic-route-strip .qual-label { white-space: nowrap; flex-shrink: 0; }
 .mic-route-strip .seg-group { flex: 1; }
