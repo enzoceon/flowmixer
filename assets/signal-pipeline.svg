@@ -30,7 +30,7 @@
     <rect width="230" height="72" rx="12" fill="#101830" stroke="#00f5d4" stroke-opacity="0.5"/>
     <circle cx="20" cy="24" r="5" fill="#00f5d4"/>
     <text x="34" y="28" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">Process &amp; Desktop Audio</text>
-    <text x="20" y="50" fill="#8c96b8" font-family="Consolas, monospace" font-size="10.5">WASAPI Process Loopback (Excl. Discord)</text>
+    <text x="20" y="50" fill="#8c96b8" font-family="Consolas, monospace" font-size="10.5">WASAPI Process Loopback (Per-App Matrix)</text>
 
     <rect y="94" width="230" height="72" rx="12" fill="#101830" stroke="#f59e0b" stroke-opacity="0.55"/>
     <circle cx="20" cy="118" r="5" fill="#f59e0b"/>
@@ -71,7 +71,7 @@
     <rect width="270" height="52" rx="10" fill="#101830" stroke="#8b5cf6" stroke-opacity="0.55"/>
     <circle cx="18" cy="26" r="4.5" fill="#8b5cf6"/>
     <text x="32" y="24" fill="#f3f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700">Virtual Mic (VB-Cable)</text>
-    <text x="32" y="40" fill="#8c96b8" font-family="Consolas, monospace" font-size="9.5">Isolated Discord / Call Mix</text>
+    <text x="32" y="40" fill="#8c96b8" font-family="Consolas, monospace" font-size="9.5">Calls / Streams / Apps Mix</text>
 
     <rect y="64" width="270" height="52" rx="10" fill="#101830" stroke="#38bdf8" stroke-opacity="0.55"/>
     <circle cx="18" cy="90" r="4.5" fill="#38bdf8"/>

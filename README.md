@@ -39,11 +39,11 @@
 
 ## Why FlowMixer?
 
-Most Windows audio routers either force clunky multi-window virtual cables with zero voice processing, or leave Discord listeners hearing distorted echoes while your screen recorder spits out washed-out blurry video.
+Most Windows audio routers either force clunky multi-window virtual cables with zero voice processing, or leave listeners hearing distorted echoes while your screen recorder spits out washed-out blurry video.
 
 **FlowMixer** unifies everything inside one responsive, dark-glass desktop studio powered by a custom **48 kHz C++20 WASAPI + Direct3D 11 native engine**:
 
-- **Route any app independently** — send Spotify, browser tabs, or game audio cleanly to your **Virtual Mic**, **Speakers**, or **Recorder** while isolating voice apps like Discord (`Excl. Discord`).
+- **Route any app independently** — send Spotify, browser tabs, voice chats, or game audio cleanly to your **Virtual Mic**, **Speakers**, or **Recorder** with optional voice-app echo exclusion.
 - **Shape every frequency in real time** — dial in deep sub-bass, mid-range warmth, vocal presence, 3D surround, overdrive loudness, and real **hardware + listener Left/Center/Right channel balance**.
 - **Hear yourself with studio clarity** — process your microphone through a full broadcast DSP rack and toggle instant **`Hear`** headphone monitoring straight from the titlebar.
 - **Record crisp `1440p60` MP4s up to `200 Mbps`** — DXGI GPU capture with **16-tap Catmull-Rom bicubic scaling**, Full-Range `0–255` BT.709 color, and lossless `24-bit WAV` playback built right into the same deck.
@@ -54,7 +54,7 @@ Most Windows audio routers either force clunky multi-window virtual cables with 
 
 1. Download **`FlowMixer-v1.0.0-win-x64-Portable.zip`** from **[Releases](https://github.com/enzoceon/flowmixer/releases/latest)**.
 2. Extract the archive anywhere and launch **`FlowMixer.exe`** *(everything required is bundled — no external .NET setup needed)*.
-3. *(Optional for Discord / calls)* Click **Install Virtual Mic** in the top bar once to set up the bundled VB-Audio Virtual Cable device, then set **CABLE Output (VB-Audio Virtual Cable)** as your input device inside Discord, OBS, or Zoom.
+3. *(Optional for virtual mic routing)* Click **Install Virtual Mic** in the top bar once to set up the bundled VB-Audio Virtual Cable device, then set **CABLE Output (VB-Audio Virtual Cable)** as your input device inside OBS, Zoom, Teams, Discord, or any app.
 
 <img src="assets/studio-wave-divider.svg" alt="" width="100%" />
 
@@ -71,7 +71,7 @@ Every audio frame flows through a lock-free `48 kHz` stereo mixing matrix (`Flow
 ## Studio Workspaces
 
 ### 1. Playground — Visual Node Patchbay
-- **Per-Application Process Loopback**: Capture individual running processes (`chrome.exe`, games, media players) or system-wide desktop audio excluding Discord (`All Desktop (Excl. Discord)`).
+- **Per-Application Process Loopback**: Capture individual running processes (`chrome.exe`, games, media players) or system-wide desktop audio with echo-safe exclusion (`All Desktop (Voice Excluded)`).
 - **Drag-and-Wire Routing**: Drag glowing port dots between Source nodes and **Virtual Mic**, **Speakers**, or **Recording** nodes with live animated Bezier wires and per-node 22-bar real-time meters.
 - **Instant Titlebar Controls**: One-click **Audio (`Live / Muted`)**, **Hear (`Hear / Muted`)**, **Mic (`Live / Muted`)**, **Always-on-Top Pin**, and **Minimize to System Tray**.
 

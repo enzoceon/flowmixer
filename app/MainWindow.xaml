@@ -154,7 +154,7 @@
                            Foreground="#F8FAFF"
                            HorizontalAlignment="Center" />
 
-                <TextBlock Text="REAL-TIME APPLICATION AUDIO ROUTER FOR DISCORD"
+                <TextBlock Text="REAL-TIME AUDIO MATRIX, EQ &amp; 1440P STUDIO"
                            FontFamily="Consolas, Segoe UI"
                            FontSize="11.5"
                            FontWeight="SemiBold"
@@ -194,7 +194,7 @@
             </StackPanel>
 
             <!-- Bottom Studio Specs Tag -->
-            <TextBlock Text="WASAPI PROCESS LOOPBACK  •  4-POINT HERMITE DSP  •  DISCORD ISOLATED"
+            <TextBlock Text="WASAPI PROCESS LOOPBACK  •  4-POINT HERMITE DSP  •  1440P60 GPU CAPTURE"
                        FontFamily="Consolas, Segoe UI"
                        FontSize="10"
                        Foreground="#4D5878"

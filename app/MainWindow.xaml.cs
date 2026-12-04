@@ -578,7 +578,7 @@ public partial class MainWindow : Window
                 Id = "src_desktop",
                 Kind = (int)FmSourceKind.AllDesktop,
                 Title = "All Desktop Audio",
-                Subtitle = "Apps & Media (Excl. Discord)",
+                Subtitle = "Apps & Media (Voice Excluded)",
                 ExcludeExe = "Discord.exe",
                 Volume = 0.85f,
                 Accent = "#00f5d4",

@@ -16,7 +16,7 @@
     <RootNamespace>FlowMixer</RootNamespace>
     <Version>1.0.0</Version>
     <Product>FlowMixer</Product>
-    <Description>Real-time Windows Application Audio Router &amp; Mixer for Discord</Description>
+    <Description>Real-time Windows Application Audio Matrix, Voice DSP, EQ &amp; 1440p60 Studio Recorder</Description>
   </PropertyGroup>
 
   <ItemGroup>

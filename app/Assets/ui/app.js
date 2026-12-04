@@ -336,7 +336,7 @@
       menu.appendChild(b);
     };
 
-    addSysBtn("All Desktop (Excl. Discord)", "Everything except voice chat", 1, "", "Discord.exe", "#00f5d4");
+    addSysBtn("All Desktop (Voice Excluded)", "Everything except voice chat", 1, "", "Discord.exe", "#00f5d4");
     addSysBtn("All Desktop (Pure)", "Full system audio", 1, "", "", "#38bdf8");
     captureDevices.forEach((d) => addSysBtn(d.name, "Microphone Input", 3, d.id, "", "#f59e0b"));
     menu.classList.remove("hidden");
